@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="DisemvowelTrolls">
+    <resource name="FSharpSignatureData.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpOptimizationData.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.DisemvowelTrolls" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.DisemvowelTrolls" action="remove"></resource>
+  </assembly>
+</linker>
